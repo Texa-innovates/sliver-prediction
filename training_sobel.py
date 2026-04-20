@@ -164,9 +164,9 @@ class StripColorTraining:
                 print("❌ Failed to read:", image_path)
                 continue
 
-            strip_lab = self.process_image(img)
+            strip_sobel = self.process_image(img)
 
-            for strip_id, values in strip_lab.items():
+            for strip_id, values in strip_sobel.items():
                 all_strip_data[strip_id].extend(values)
 
         # -------- STEP 2: SAVE JSON --------
